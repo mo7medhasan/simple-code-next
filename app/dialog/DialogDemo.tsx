@@ -50,7 +50,7 @@ export default function DialogDemo() {
         }}
       >
         <div className="bg-white p-10 flex flex-col items-center text-center">
-          <h1 className="text-2xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-4">
+          <h1 className="text-2xl font-bold bg-linear-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-4">
             Hello! 👋
           </h1>
           <p className="text-gray-600 mb-6 text-lg">
@@ -58,7 +58,7 @@ export default function DialogDemo() {
           </p>
           <button
             onClick={closeDialog}
-            className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white px-6 py-2 rounded-full font-semibold shadow-md hover:scale-105 transition"
+            className="bg-linear-to-r from-indigo-500 to-purple-500 text-white px-6 py-2 rounded-full font-semibold shadow-md hover:scale-105 transition"
           >
             Close
           </button>
